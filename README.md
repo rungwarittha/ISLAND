@@ -1,6 +1,4 @@
-# ISLAND
-
-### Ingredients-based Storm aLgorithm Applied to the eNsemble Data (ISLAND)
+# Ingredients-based Storm aLgorithm Applied to the eNsemble Data (ISLAND)
 
 ISLAND uses WRF ensemble forecasts to study how the storm environment relates
 to storm type and rainfall. This repository holds the ISLAND library, which
